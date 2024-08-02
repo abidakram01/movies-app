@@ -1,0 +1,115 @@
+export default {
+  target: "static",
+
+  ssr: false,
+
+  generate: {
+    fallback: true,
+  },
+
+  head: {
+    title: "Browse Movies, TV Shows and People",
+    meta: [
+      { charset: "utf-8" },
+      { name: "viewport", content: "width=device-width, initial-scale=1" },
+      {
+        hid: "description",
+        name: "description",
+        content: "Browse Movies, TV Shows and People",
+      },
+      { hid: "author", name: "author", content: "Abid Akram" },
+      { hid: "og:locale", property: "og:locale", content: "en_US" },
+      { hid: "og:title", property: "og:title", content: "Movies App" },
+      {
+        hid: "og:description",
+        property: "og:description",
+        content: "Browse Movies, TV Shows and People",
+      },
+      { hid: "og:type", property: "og:type", content: "website" },
+      {
+        hid: "og:url",
+        property: "og:url",
+        content: "https://abidakram.com",
+      },
+      { name: "twitter:card", content: "summary" },
+      { name: "twitter:title", content: "Movies" },
+      {
+        name: "twitter:description",
+        content: "Browse Movies, TV Shows and People",
+      },
+      { name: "twitter:site", content: "@abidakramk" },
+      { name: "twitter:creator", content: "@abidakramk" },
+      {
+        name: "twitter:image",
+        content: "https://abidakram.com",
+      },
+    ],
+    link: [
+      { rel: "icon", type: "image/x-icon", href: "/favicon.ico" },
+      {
+        rel: "stylesheet",
+        href: "//fonts.googleapis.com/css?family=Roboto:300,400,500",
+      },
+    ],
+  },
+
+  css: ["@/assets/css/global.scss"],
+
+  plugins: [
+    "~/plugins/lazyload.js",
+    "~/plugins/filters.js",
+    { src: "~/plugins/ga.js", ssr: false },
+  ],
+
+  components: true,
+
+  buildModules: [
+    "@nuxtjs/eslint-module",
+  ],
+
+  modules: ["@nuxtjs/dotenv", "@nuxtjs/axios", "@nuxtjs/pwa"],
+
+  axios: {
+    baseURL: "/",
+  },
+
+  pwa: {
+    manifest: {
+      lang: "en",
+      name: "Movies",
+      short_name: "Movies",
+      description: "Browse Movies, TV Shows and People",
+      theme_color: "#a6db38",
+      background_color: "#0f0415",
+    },
+  },
+
+  loaders: {
+    cssModules: {
+      camelCase: true,
+      localIdentName: "ab_[local]_ak[hash:base64:5]",
+    },
+  },
+
+
+
+  vue: {
+    config: {
+      productionTip: false,
+      devtools: false,
+    },
+  },
+
+  env: {
+    FRONTEND_URL: process.env.FRONTEND_URL || "",
+    API_KEY: process.env.API_KEY || "",
+    API_LANG: process.env.API_LANG || "en-US",
+    API_COUNTRY: process.env.API_COUNTRY || "GB",
+    API_YOUTUBE_KEY: process.env.API_YOUTUBE_KEY || "",
+    GA: process.env.GA || "",
+  },
+
+  loading: {
+    color: "#a6db38",
+  },
+};
