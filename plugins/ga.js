@@ -1,7 +1,3 @@
-import { get } from 'tiny-cookie';
-import { supportsLocalStorage } from '~/mixins/Functions';
-
-/* eslint-disable */
 export default ({ app }) => {
   /*
   ** Only run on client-side and only in production mode
@@ -13,10 +9,11 @@ export default ({ app }) => {
   */
   let cookieconsent;
 
-  if (supportsLocalStorage()) {
+  if (typeof localStorage !== 'undefined') {
     cookieconsent = localStorage.getItem('cookieconsent');
   } else {
-    cookieconsent = get('cookieconsent');
+    cookieconsent = document.cookie.split('; ').find(row => row.startsWith('cookieconsent='));
+    if (cookieconsent) cookieconsent = cookieconsent.split('=')[1];
   }
 
   if (cookieconsent !== 'accepted') return;

@@ -1,12 +1,9 @@
 export default {
   target: "static",
-
   ssr: false,
-
   generate: {
     fallback: true,
   },
-
   head: {
     title: "Browse Movies, TV Shows and People",
     meta: [
@@ -51,28 +48,29 @@ export default {
         href: "//fonts.googleapis.com/css?family=Roboto:300,400,500",
       },
     ],
+    script: [
+      {
+        hid: 'gtm',
+        async: true,
+        src: `https://www.googletagmanager.com/gtm.js?id=${process.env.GTM_ID}`,
+      },
+    ],
+    __dangerouslyDisableSanitizers: ['script'],
   },
-
   css: ["@/assets/css/global.scss"],
-
   plugins: [
     "~/plugins/lazyload.js",
     "~/plugins/filters.js",
     { src: "~/plugins/ga.js", ssr: false },
   ],
-
   components: true,
-
   buildModules: [
     "@nuxtjs/eslint-module",
   ],
-
   modules: ["@nuxtjs/dotenv", "@nuxtjs/axios", "@nuxtjs/pwa"],
-
   axios: {
     baseURL: "/",
   },
-
   pwa: {
     manifest: {
       lang: "en",
@@ -83,30 +81,27 @@ export default {
       background_color: "#0f0415",
     },
   },
-
   loaders: {
     cssModules: {
       camelCase: true,
       localIdentName: "[local]_[hash:base64:5]",
     },
   },
-
   vue: {
     config: {
       productionTip: false,
       devtools: false,
     },
   },
-
   env: {
     FRONTEND_URL: process.env.FRONTEND_URL || "",
     API_KEY: process.env.API_KEY || "",
     API_LANG: process.env.API_LANG || "en-US",
     API_COUNTRY: process.env.API_COUNTRY || "US",
     API_YOUTUBE_KEY: process.env.API_YOUTUBE_KEY || "",
+    GTM_ID: process.env.GTM_ID || "",
     GA: process.env.GA || "",
   },
-
   loading: {
     color: "#D52B3B",
   },
