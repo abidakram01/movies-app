@@ -2,7 +2,7 @@
 
 Progressive web app featuring movies and tv shows from [The Movie Database (TMDb)](https://developers.themoviedb.org/3) API. Built using [Vue.js](https://github.com/vuejs/vue) and [Nuxt.js](https://github.com/nuxt/nuxt.js).
 
-Live demo hosted on Netlify can be found at [https://abidakram.com](https://abidakram.com).
+Live demo hosted on Netlify can be found at [https://movies.abidakram.com](https://movies.abidakram.com).
 
 Built as a side project to learn some new skills 🔥🔥
 

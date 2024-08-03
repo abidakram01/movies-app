@@ -1,6 +1,6 @@
 <template>
   <footer :class="$style.footer">
-    <p>&copy; {{ new Date().getFullYear() }} Abid Akram. All rights reserved. <a target="_blank" href="https://abidakram.com/cookie-policy" rel="noopener">Cookie Policy</a>.</p>
+    <p>&copy; {{ new Date().getFullYear() }} Abid Akram. All rights reserved. <a target="_blank" href="https://movies.abidakram.com/cookie-policy" rel="noopener">Cookie Policy</a>.</p>
     <p>Designed and built by me, data provided by <a target="_blank" href="https://www.themoviedb.org/" rel="noopener">TMDb</a>.</p>
 
     <ul class="nolist">

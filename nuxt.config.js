@@ -29,7 +29,7 @@ export default {
       {
         hid: "og:url",
         property: "og:url",
-        content: "https://abidakram.com",
+        content: "https://movies.abidakram.com",
       },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:title", content: "Movies" },
@@ -41,7 +41,7 @@ export default {
       { name: "twitter:creator", content: "@abidakramk" },
       {
         name: "twitter:image",
-        content: "https://abidakram.com",
+        content: "https://movies.abidakram.com",
       },
     ],
     link: [
@@ -87,7 +87,7 @@ export default {
   loaders: {
     cssModules: {
       camelCase: true,
-      localIdentName: "ab_[local]_ak[hash:base64:5]",
+      localIdentName: "[local]_[hash:base64:5]",
     },
   },
 
