@@ -64,9 +64,37 @@ export default {
         type: 'text/javascript',
         charset: 'utf-8'
       },
+      // Add Statcounter script
+      {
+        src: "https://www.statcounter.com/counter/counter.js",
+        async: true,
+      },
+      {
+        hid: 'statcounter-init',
+        innerHTML: `
+          var sc_project=13026675; 
+          var sc_invisible=1; 
+          var sc_security="721041a3";
+        `,
+        type: 'text/javascript',
+        charset: 'utf-8',
+      },
+    ],
+    noscript: [
+      {
+        innerHTML: `
+          <div class="statcounter">
+            <a title="Web Analytics" href="https://statcounter.com/" target="_blank">
+              <img class="statcounter" src="https://c.statcounter.com/13026675/0/721041a3/1/" alt="Web Analytics" referrerPolicy="no-referrer-when-downgrade">
+            </a>
+          </div>
+        `,
+        body: true,
+      },
     ],
     __dangerouslyDisableSanitizersByTagID: {
-      'gtag-init': ['innerHTML']
+      'gtag-init': ['innerHTML'],
+      'statcounter-init': ['innerHTML']
     }
   },
   css: ["@/assets/css/global.scss"],

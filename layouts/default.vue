@@ -10,20 +10,6 @@
     <Nav />
     <nuxt />
     <Footer />
-    <!-- Add the Statcounter code just before the closing </div> tag -->
-    <script type="text/javascript">
-      var sc_project=13026675; 
-      var sc_invisible=1; 
-      var sc_security="721041a3"; 
-    </script>
-    <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
-    <noscript>
-      <div class="statcounter">
-        <a title="Web Analytics" href="https://statcounter.com/" target="_blank">
-          <img class="statcounter" src="https://c.statcounter.com/13026675/0/721041a3/1/" alt="Web Analytics" referrerpolicy="no-referrer-when-downgrade">
-        </a>
-      </div>
-    </noscript>
   </div>
 </template>
 
