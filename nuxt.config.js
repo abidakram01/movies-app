@@ -50,12 +50,24 @@ export default {
     ],
     script: [
       {
-        hid: 'gtm',
+        src: "https://www.googletagmanager.com/gtag/js?id=G-HWEEK7BMJX",
         async: true,
-        src: `https://www.googletagmanager.com/gtm.js?id=${process.env.GTM_ID}`,
+      },
+      {
+        hid: 'gtag-init',
+        innerHTML: `
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', '${process.env.GA}');
+        `,
+        type: 'text/javascript',
+        charset: 'utf-8'
       },
     ],
-    __dangerouslyDisableSanitizers: ['script'],
+    __dangerouslyDisableSanitizersByTagID: {
+      'gtag-init': ['innerHTML']
+    }
   },
   css: ["@/assets/css/global.scss"],
   plugins: [
@@ -100,7 +112,7 @@ export default {
     API_COUNTRY: process.env.API_COUNTRY || "US",
     API_YOUTUBE_KEY: process.env.API_YOUTUBE_KEY || "",
     GTM_ID: process.env.GTM_ID || "",
-    GA: process.env.GA || "",
+    GA: process.env.GA || "G-HWEEK7BMJX",
   },
   loading: {
     color: "#D52B3B",
