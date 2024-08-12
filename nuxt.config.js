@@ -66,26 +66,26 @@ export default {
       },
       // Add Statcounter script
       {
-        src: "https://www.statcounter.com/counter/counter.js",
-        async: true,
-      },
-      {
-        hid: 'statcounter-init',
+        hid: 'statcounter-script',
         innerHTML: `
-          var sc_project=13026675; 
+          var sc_project=13026768; 
           var sc_invisible=1; 
-          var sc_security="721041a3";
+          var sc_security="c0322ce9"; 
         `,
         type: 'text/javascript',
         charset: 'utf-8',
+      },
+      {
+        src: "https://www.statcounter.com/counter/counter.js",
+        async: true,
       },
     ],
     noscript: [
       {
         innerHTML: `
           <div class="statcounter">
-            <a title="Web Analytics" href="https://statcounter.com/" target="_blank">
-              <img class="statcounter" src="https://c.statcounter.com/13026675/0/721041a3/1/" alt="Web Analytics" referrerPolicy="no-referrer-when-downgrade">
+            <a title="Web Analytics Made Easy - Statcounter" href="https://statcounter.com/" target="_blank">
+              <img class="statcounter" src="https://c.statcounter.com/13026768/0/c0322ce9/1/" alt="Web Analytics Made Easy - Statcounter" referrerPolicy="no-referrer-when-downgrade">
             </a>
           </div>
         `,
@@ -94,7 +94,7 @@ export default {
     ],
     __dangerouslyDisableSanitizersByTagID: {
       'gtag-init': ['innerHTML'],
-      'statcounter-init': ['innerHTML']
+      'statcounter-script': ['innerHTML']
     }
   },
   css: ["@/assets/css/global.scss"],
