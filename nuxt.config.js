@@ -28,7 +28,7 @@ export default {
       {
         hid: "og:url",
         property: "og:url",
-        content: "https://movies.abidakram.com",
+        content: "https://trailerhubpro.netlify.app",
       },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:title", content: "Movies" },
@@ -40,7 +40,7 @@ export default {
       { name: "twitter:creator", content: "@abidakramk" },
       {
         name: "twitter:image",
-        content: "https://movies.abidakram.com",
+        content: "https://trailerhubpro.netlify.app",
       },
     ],
     link: [
@@ -52,7 +52,7 @@ export default {
     ],
     script: [
       {
-        src: "https://www.googletagmanager.com/gtag/js?id=G-HWEEK7BMJX",
+        src: "https://www.googletagmanager.com/gtag/js?id=G-1NFFNV8DL8",
         async: true,
       },
       {
