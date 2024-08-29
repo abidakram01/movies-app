@@ -52,7 +52,7 @@ export default {
     ],
     script: [
       {
-        src: "https://www.googletagmanager.com/gtag/js?id=G-1NFFNV8DL8",
+        src: "https://www.googletagmanager.com/gtag/js?id=G-HWEEK7BMJX",
         async: true,
       },
       {
@@ -142,7 +142,7 @@ export default {
     API_COUNTRY: process.env.API_COUNTRY || "US",
     API_YOUTUBE_KEY: process.env.API_YOUTUBE_KEY || "",
     GTM_ID: process.env.GTM_ID || "",
-    GA: process.env.GA || "G-1NFFNV8DL8",
+    GA: process.env.GA || "G-HWEEK7BMJX",
   },
   loading: {
     color: "#D52B3B",
