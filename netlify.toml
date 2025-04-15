@@ -1,5 +1,0 @@
-[[redirects]]
-  from = "/*"
-  to = "https://flixmovies.abidakram.com/:splat"
-  status = 301
-  force = true
