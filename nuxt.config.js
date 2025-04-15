@@ -104,6 +104,7 @@ export default {
     "~/plugins/lazyload.js",
     "~/plugins/filters.js",
     { src: "~/plugins/ga.js", ssr: false },
+    { src: '~/plugins/redirect.js', mode: 'client' }
   ],
   components: true,
   buildModules: [
